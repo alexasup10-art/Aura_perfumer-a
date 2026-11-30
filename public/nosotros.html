@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la inspiración detrás de AURA.">
+    <title>Nosotros | AURA</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">AURA</a>
+        <p class="eslogan">Tu esencia, tu historia.</p>
+
+        <button type="button" class="menu-toggle"
+                aria-expanded="false" aria-controls="navegacion">
+            ☰ Menú
+        </button>
+
+        <nav aria-label="Navegación principal">
+            <ul id="navegacion">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Fragancias</a></li>
+                <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="titulo-pagina">
+            <p class="etiqueta">NUESTRA HISTORIA</p>
+            <h1>La esencia de AURA</h1>
+            <p>Creemos que un aroma puede expresar lo que las palabras no dicen.</p>
+        </section>
+
+        <section class="seccion historia">
+            <h2>Más que un perfume</h2>
+            <p>
+                AURA nace de la idea de que cada persona tiene una esencia
+                propia. Por eso, nuestra colección reúne propuestas para
+                diferentes gustos, estilos y ocasiones.
+            </p>
+            <p>
+                Nos inspira la elegancia, la individualidad y la capacidad
+                de los aromas para acompañar recuerdos especiales.
+            </p>
+        </section>
+
+        <section class="seccion video-aura">
+            <h2>Descubre el mundo AURA</h2>
+            <p>
+                Disfruta de este video de presentación de nuestra inspiración
+                y del universo de las fragancias.
+            </p>
+
+            <video id="video-aura" preload="metadata" playsinline>
+                <source src="video/aura.mp3.mp4" type="video/mp4">
+                Tu navegador no admite la reproducción de video.
+            </video>
+
+            <button type="button" class="boton" id="boton-video">
+                Reproducir video
+            </button>
+        </section>
+
+        <section class="invitacion">
+            <h2>Descubre tu próxima fragancia</h2>
+            <a class="boton boton-claro" href="menu.html">Ver colección</a>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 AURA Perfumería. Todos los derechos reservados.</p>
+        <p>Tu esencia, tu historia.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/app.js" defer></script>
+<script src="js/jquery.js" defer></script>
+</body>
+</html>

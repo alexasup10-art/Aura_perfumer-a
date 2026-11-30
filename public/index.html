@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA: descubre fragancias elegantes que reflejan tu esencia.">
+    <title>AURA | Perfumería</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">AURA</a>
+        <p class="eslogan">Tu esencia, tu historia.</p>
+
+        <button type="button" class="menu-toggle"
+                aria-expanded="false" aria-controls="navegacion">
+            ☰ Menú
+        </button>
+
+        <nav aria-label="Navegación principal">
+            <ul id="navegacion">
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="menu.html">Fragancias</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-texto">
+                <p class="etiqueta">EL ARTE DE SENTIR</p>
+                <h1>Encuentra la fragancia que habla de ti</h1>
+                <p>
+                    Cada aroma cuenta una historia. Descubre perfumes que
+                    expresan tu personalidad y convierten los momentos
+                    cotidianos en recuerdos especiales.
+                </p>
+                <a class="boton" href="menu.html">Explorar fragancias</a>
+            </div>
+
+            <figure class="hero-imagen">
+                <img src="img/perfume1.jpg"
+                     alt="Perfume de la colección AURA">
+                <figcaption>Una esencia, mil emociones.</figcaption>
+            </figure>
+        </section>
+
+        <section class="seccion contenido">
+            <h2>Encuentra tu estilo</h2>
+            <p class="introduccion">
+                Explora familias olfativas y descubre cuál se adapta mejor
+                a tus gustos y a cada ocasión.
+            </p>
+
+            <div class="tarjetas-info">
+                <article class="tarjeta-info">
+                    <h3>Notas florales</h3>
+                    <p>
+                        Delicadas y luminosas, ideales para quienes disfrutan
+                        de aromas frescos y románticos.
+                    </p>
+                </article>
+
+                <article class="tarjeta-info">
+                    <h3>Notas dulces</h3>
+                    <p>
+                        Acordes cálidos y envolventes que evocan comodidad,
+                        dulzura y cercanía.
+                    </p>
+                </article>
+
+                <article class="tarjeta-info">
+                    <h3>Notas intensas</h3>
+                    <p>
+                        Aromas profundos y sofisticados para quienes prefieren
+                        fragancias con carácter.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion multimedia">
+            <h2>Un momento para disfrutar AURA</h2>
+            <p>Activa la música y disfruta de una experiencia relajante.</p>
+
+            <audio id="musica-aura" loop preload="none">
+                <source src="audio/musica-aura.mp3" type="audio/mpeg">
+                Tu navegador no admite audio.
+            </audio>
+
+            <button type="button" class="boton" id="boton-musica">
+                Reproducir música
+            </button>
+        </section>
+
+        <section class="seccion sello-aura">
+            <h2>Nuestra esencia</h2>
+            <p>Un pequeño sello que representa el espíritu de AURA.</p>
+
+            <canvas id="canvas-aura" width="260" height="190">
+                Sello decorativo de AURA.
+            </canvas>
+        </section>
+
+        <section class="invitacion">
+            <h2>¿Necesitas ayuda para elegir?</h2>
+            <p>Estaremos encantados de conocer tus preferencias.</p>
+            <a class="boton boton-claro" href="contacto.html">
+                Contáctanos
+            </a>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 AURA Perfumería. Todos los derechos reservados.</p>
+        <p>Encuentra tu esencia, expresa tu personalidad.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/app.js" defer></script>
+<script src="js/jquery.js" defer></script>
+</body>
+</html>

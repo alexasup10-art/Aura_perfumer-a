@@ -1,0 +1,651 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --color-borgona: #702344;
+    --color-rosa: #d77da4;
+    --color-lila: #e8def4;
+    --color-suave: #fff4f8;
+    --color-blanco: #ffffff;
+    --color-texto: #493540;
+    --color-borde: #ead6e0;
+    --sombra: 0 10px 28px rgba(91, 37, 63, 0.10);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fffafd;
+    color: var(--color-texto);
+    font-family: 'DM Sans', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: var(--color-borgona);
+}
+
+h1, h2, h3, .marca {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+}
+
+h2 {
+    color: var(--color-borgona);
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+}
+
+h3 {
+    color: var(--color-borgona);
+}
+
+.encabezado {
+    position: relative;
+    padding: 22px 6%;
+    background: var(--color-blanco);
+    border-bottom: 1px solid var(--color-borde);
+    text-align: center;
+}
+
+.marca {
+    display: inline-block;
+    color: var(--color-borgona);
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-decoration: none;
+}
+
+.eslogan {
+    margin: 3px 0 15px;
+    color: #8b6277;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+}
+
+.encabezado nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.encabezado nav a {
+    display: inline-block;
+    padding: 8px 4px;
+    color: var(--color-texto);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.encabezado nav a:hover,
+.encabezado nav a[aria-current="page"] {
+    color: var(--color-rosa);
+}
+
+.menu-toggle {
+    display: none;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 9px;
+    background: var(--color-borgona);
+    color: var(--color-blanco);
+    font: inherit;
+    cursor: pointer;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    padding: 65px 8%;
+    background: linear-gradient(135deg, #fff4f8, #f0e8f8);
+}
+
+.hero-texto {
+    max-width: 650px;
+}
+
+.hero-texto h1 {
+    margin: 12px 0 20px;
+    color: var(--color-borgona);
+}
+
+.etiqueta {
+    color: #a84f78;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.hero-imagen {
+    margin: 0;
+    text-align: center;
+}
+
+.hero-imagen img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 180px 180px 18px 18px;
+    box-shadow: var(--sombra);
+}
+
+figcaption {
+    padding-top: 10px;
+    color: #81596f;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 24px;
+    border: 2px solid var(--color-borgona);
+    border-radius: 9px;
+    background: var(--color-borgona);
+    color: var(--color-blanco);
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.boton:hover {
+    transform: translateY(-2px);
+    background: #8d3159;
+}
+
+.boton:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+}
+
+.boton-claro {
+    border-color: var(--color-blanco);
+    background: var(--color-blanco);
+    color: var(--color-borgona);
+}
+
+.seccion {
+    width: min(1100px, 88%);
+    margin: 0 auto;
+    padding: 55px 0;
+}
+
+.contenido,
+.titulo-pagina {
+    text-align: center;
+}
+
+.introduccion {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.tarjetas-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.tarjeta-info {
+    padding: 25px;
+    border: 1px solid var(--color-borde);
+    border-radius: 15px;
+    background: var(--color-blanco);
+    box-shadow: var(--sombra);
+    text-align: left;
+}
+
+.tarjeta-info h3 {
+    margin-top: 0;
+}
+
+.titulo-pagina {
+    padding: 48px 6% 20px;
+    background: linear-gradient(135deg, #fff4f8, #f0e8f8);
+}
+
+.titulo-pagina h1 {
+    margin: 10px 0;
+    color: var(--color-borgona);
+}
+
+.titulo-pagina > p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.catalogo {
+    padding-top: 25px;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.producto {
+    overflow: hidden;
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+    background: var(--color-blanco);
+    box-shadow: var(--sombra);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.producto.resaltado,
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(112, 35, 68, 0.19);
+}
+
+.imagen-producto {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background: var(--color-suave);
+}
+
+.producto-contenido {
+    padding: 20px;
+}
+
+.producto-contenido h2 {
+    margin: 5px 0 10px;
+    font-size: 1.5rem;
+}
+
+.categoria {
+    margin: 0;
+    color: #a84f78;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.precio {
+    color: var(--color-borgona);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.invitacion {
+    padding: 45px 7%;
+    background: var(--color-borgona);
+    color: var(--color-blanco);
+    text-align: center;
+}
+
+.invitacion h2 {
+    color: var(--color-blanco);
+}
+
+.multimedia,
+.sello-aura,
+.video-aura,
+.historia,
+.formulario-seccion {
+    width: min(850px, 88%);
+    margin: 35px auto;
+    padding: 30px;
+    border: 1px solid var(--color-borde);
+    border-radius: 18px;
+    background: var(--color-suave);
+    box-shadow: var(--sombra);
+    text-align: center;
+}
+
+.historia {
+    text-align: left;
+}
+
+#musica-aura {
+    display: none;
+}
+
+#video-aura {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    max-height: 420px;
+    margin: 22px auto;
+    border-radius: 12px;
+    background: #30212b;
+}
+
+#canvas-aura {
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.formulario-seccion {
+    text-align: left;
+}
+
+#form-contacto {
+    display: grid;
+    gap: 20px;
+}
+
+.campo {
+    display: grid;
+    gap: 8px;
+}
+
+.campo label,
+.campo legend {
+    color: var(--color-borgona);
+    font-weight: 700;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d9bdcc;
+    border-radius: 8px;
+    background: var(--color-blanco);
+    color: var(--color-texto);
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--color-rosa);
+    outline-offset: 2px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.preferencias {
+    padding: 15px;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 8px;
+    font-weight: 400 !important;
+}
+
+#campo-otro[hidden] {
+    display: none !important;
+}
+
+.error {
+    color: #a00028;
+    font-weight: 600;
+}
+
+.exito {
+    color: #176b3a;
+    font-weight: 600;
+}
+
+.pie {
+    padding: 25px 6%;
+    background: #f1e5ee;
+    color: #634252;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.pie p {
+    margin: 5px 0;
+}
+
+@media (max-width: 800px) {
+    .menu-toggle {
+        display: inline-block;
+        margin: 8px auto;
+    }
+
+    .encabezado nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 1000;
+        width: 100%;
+        padding: 10px 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--color-borgona);
+        box-shadow: var(--sombra);
+    }
+
+    .encabezado nav ul.activo {
+        display: flex;
+    }
+
+    .encabezado nav li {
+        width: 100%;
+    }
+
+    .encabezado nav a {
+        display: block;
+        padding: 12px 20px;
+        color: var(--color-blanco);
+    }
+
+    .encabezado nav a:hover,
+    .encabezado nav a[aria-current="page"] {
+        background: #8d3159;
+        color: var(--color-blanco);
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 7%;
+    }
+
+    .hero-imagen img {
+        height: 320px;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .tarjetas-info,
+    .contenedor-productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .seccion {
+        padding: 35px 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .tarjetas-info,
+    .contenedor-productos {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-producto {
+        height: 300px;
+    }
+
+    .multimedia,
+    .sello-aura,
+    .video-aura,
+    .historia,
+    .formulario-seccion {
+        padding: 20px;
+    }
+
+    .marca {
+        font-size: 2rem;
+    }
+}
+
+/* ===== LABORATORIO 8: Formulario con Bootstrap ===== */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-rosa);
+    box-shadow: 0 0 0 0.25rem rgba(215, 125, 164, 0.25);
+}
+
+
+/* ===== LABORATORIO 8: Bootstrap, tarjetas, gráfico y formulario ===== */
+#contenedor-productos .card.producto {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+    background: var(--color-blanco);
+    box-shadow: var(--sombra);
+}
+
+#contenedor-productos .imagen-producto-menu {
+    display: block;
+    width: 100%;
+    height: 260px;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    background: var(--color-suave);
+}
+
+#contenedor-productos .card-body {
+    padding: 22px;
+}
+
+#contenedor-productos .card-title {
+    margin: 5px 0 10px;
+    color: var(--color-borgona);
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+#contenedor-productos .card-text {
+    color: var(--color-texto);
+}
+
+#contenedor-productos .boton-detalle {
+    border-color: var(--color-borgona);
+    color: var(--color-borgona);
+}
+
+#contenedor-productos .boton-detalle:hover {
+    background: var(--color-borgona);
+    color: var(--color-blanco);
+}
+
+.grafico-contenedor {
+    position: relative;
+    width: 100%;
+    min-height: 280px;
+    padding: 22px;
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+    background: var(--color-blanco);
+    box-shadow: var(--sombra);
+}
+
+.grafico-precios h2 {
+    color: var(--color-borgona);
+}
+
+.formulario-seccion .form-label,
+.formulario-seccion legend {
+    color: var(--color-borgona);
+    font-weight: 700;
+}
+
+.formulario-seccion .form-control:focus,
+.formulario-seccion .form-select:focus {
+    border-color: var(--color-rosa);
+    box-shadow: 0 0 0 0.25rem rgba(215, 125, 164, 0.25);
+}
+
+.formulario-seccion .form-check-input:checked {
+    border-color: var(--color-borgona);
+    background-color: var(--color-borgona);
+}
+
+.formulario-seccion .invalid-feedback {
+    display: none;
+}
+
+.formulario-seccion .form-control.is-invalid ~ .invalid-feedback,
+.formulario-seccion .form-select.is-invalid ~ .invalid-feedback {
+    display: block;
+}
+
+.formulario-seccion .preferencias .invalid-feedback {
+    display: none;
+}
+
+.formulario-seccion .preferencias legend {
+    font-size: 1rem;
+}
+
+.btn-aura {
+    border: 1px solid var(--color-borgona);
+    border-radius: 9px;
+    padding: 11px 22px;
+    background: var(--color-borgona);
+    color: var(--color-blanco);
+    font-weight: 600;
+}
+
+.btn-aura:hover,
+.btn-aura:focus {
+    border-color: #8d3159;
+    background: #8d3159;
+    color: var(--color-blanco);
+}
+
+#form-mensaje.error { color: #a00028; font-weight: 600; }
+#form-mensaje.exito { color: #176b3a; font-weight: 600; }
+
+@media (max-width: 520px) {
+    #contenedor-productos .imagen-producto-menu { height: 280px; }
+    .grafico-contenedor { padding: 12px; }
+}

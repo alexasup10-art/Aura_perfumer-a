@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con AURA y comparte tus preferencias de fragancias.">
+    <title>Contacto | AURA</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <!-- Bootstrap 5.3.8 antes de los estilos propios -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">AURA</a>
+        <p class="eslogan">Tu esencia, tu historia.</p>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navegacion">☰ Menú</button>
+        <nav aria-label="Navegación principal">
+            <ul id="navegacion">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Fragancias</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="titulo-pagina">
+            <p class="etiqueta">ESTAMOS PARA TI</p>
+            <h1>Hablemos de tu esencia</h1>
+            <p>Cuéntanos qué buscas y cuáles son tus preferencias. En AURA queremos ayudarte a encontrar una fragancia que represente tu personalidad.</p>
+        </section>
+
+        <section class="seccion formulario-seccion">
+            <form id="form-contacto" novalidate>
+                <div class="campo">
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Escribe tu nombre" autocomplete="name" required>
+                    <div class="invalid-feedback">Escribe tu nombre.</div>
+                </div>
+
+                <div class="campo">
+                    <label for="correo" class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" id="correo" name="correo" placeholder="ejemplo@correo.com" autocomplete="email" required>
+                    <div class="invalid-feedback">Escribe un correo electrónico válido.</div>
+                </div>
+
+                <div class="campo">
+                    <label for="motivo" class="form-label">Motivo de contacto</label>
+                    <select id="motivo" class="form-select" name="motivo" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="consulta">Consulta sobre perfumes</option>
+                        <option value="pedido">Información sobre un pedido</option>
+                        <option value="recomendacion">Recomendación personalizada</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <div class="invalid-feedback">Selecciona el motivo de contacto.</div>
+                </div>
+
+                <div class="campo" id="campo-otro" hidden>
+                    <label for="otro-motivo" class="form-label">Especifica el motivo</label>
+                    <input type="text" class="form-control" id="otro-motivo" name="otro-motivo" placeholder="Escribe el motivo">
+                    <div class="invalid-feedback">Especifica el motivo.</div>
+                </div>
+
+                <fieldset class="campo preferencias">
+                    <legend>¿Qué tipo de fragancia prefieres?</legend>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="preferencia" id="preferencia-floral" value="floral" required>
+                        <label class="form-check-label" for="preferencia-floral">Floral</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="preferencia" id="preferencia-gourmand" value="gourmand">
+                        <label class="form-check-label" for="preferencia-gourmand">Dulce o gourmand</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="preferencia" id="preferencia-otra" value="otra">
+                        <label class="form-check-label" for="preferencia-otra">Otra</label>
+                    </div>
+                    <div class="invalid-feedback" id="preferencia-error">Selecciona una preferencia.</div>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="mensaje" class="form-label">Tu mensaje</label>
+                    <textarea id="mensaje" class="form-control" name="mensaje" rows="5" placeholder="Cuéntanos qué fragancia buscas..." required></textarea>
+                    <div class="invalid-feedback">Escribe tu mensaje.</div>
+                </div>
+
+                <button type="submit" class="btn btn-aura" id="boton-enviar">
+                    <i class="bi bi-send me-2"></i>Enviar mensaje
+                </button>
+                <p id="form-mensaje" class="mt-3" aria-live="polite" role="status"></p>
+                <audio id="sonido-confirmacion" src="audio/confirmacion.mp3" preload="auto"></audio>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 AURA Perfumería. Todos los derechos reservados.</p>
+        <p>Tu esencia, tu historia.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/jquery.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "aura-perfumeria-lab8",
+  "version": "1.0.0",
+  "description": "Sitio web AURA - Laboratorios de Programacion Web",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

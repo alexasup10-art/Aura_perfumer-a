@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Colección AURA | Perfumería</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <!-- Bootstrap 5.3.8 (antes de los estilos propios) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #fff5fa;
+            color: #54223d;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background-color: #702747;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: 6px;
+        }
+
+        header p {
+            margin-top: 5px;
+        }
+
+        /* NAVEGACIÓN */
+
+        nav {
+            background-color: #f0d5e4;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #702747;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #b04c80;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        main {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .introduccion {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .introduccion h2 {
+            font-size: 32px;
+            margin-bottom: 12px;
+            color: #702747;
+        }
+
+        .introduccion p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* TARJETAS */
+
+        .producto {
+            background-color: white;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px rgba(112, 39, 71, 0.12);
+            border: 1px solid #efd4e2;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .producto:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 9px 22px rgba(112, 39, 71, 0.20);
+        }
+
+        /* IMÁGENES */
+
+        .producto img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            display: block;
+            margin-bottom: 18px;
+            border-radius: 10px;
+        }
+
+        .producto h3 {
+            color: #702747;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .producto p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 8px 0;
+        }
+
+        .categoria {
+            color: #b04c80;
+            font-weight: bold;
+        }
+
+        .mensaje {
+            text-align: center;
+            padding: 25px;
+            font-size: 18px;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #702747;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        /* DISEÑO RESPONSIVE (la rejilla ahora la controla Bootstrap) */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 29px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            .introduccion h2 {
+                font-size: 26px;
+            }
+
+        }
+
+        /* Ajustes para la rejilla de Bootstrap en el menú (Laboratorio 8) */
+
+        #contenedor-productos .card.producto {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        #contenedor-productos .card-img-top {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            margin-bottom: 0;
+            border-radius: 16px 16px 0 0;
+        }
+
+        #contenedor-productos .card-body {
+            padding: 20px;
+        }
+
+        /* Gráfico de precios */
+
+        .grafico-precios h2 {
+            color: #702747;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+        <h1>AURA</h1>
+        <p>La esencia de tu personalidad</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Colección</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <section class="introduccion">
+
+            <h2>Nuestra colección</h2>
+
+            <p>
+                Descubre las fragancias AURA y encuentra
+                el aroma que representa tu esencia.
+                Cada perfume expresa una personalidad
+                diferente a través de sus notas y aromas.
+            </p>
+
+        </section>
+
+        <!-- REJILLA DE TARJETAS (Bootstrap) -->
+
+        <section id="menu" class="container">
+
+            <!-- Aquí Vue dibuja los filtros, las tarjetas y el pedido (js/menu-vue.js) -->
+            <div id="app-menu"></div>
+
+        </section>
+
+        <!-- GRÁFICO DE PRECIOS (Chart.js) -->
+
+        <section class="container my-5 grafico-precios">
+
+            <h2 class="text-center">Precios del menú</h2>
+
+            <canvas id="grafico-precios" height="120"></canvas>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+        <p>&copy; 2026 AURA Perfumería. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- VENTANA MODAL DEL PRODUCTO (una sola vez) -->
+
+    <div class="modal fade" id="modalProducto" tabindex="-1"
+         aria-labelledby="modal-titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal-titulo">Producto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body" id="modal-texto">Detalle del producto</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1"></script>
+    <!-- Vue 3 (framework elegido) y mi componente del menú -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.prod.js"></script>
+    <script src="js/menu-vue.js"></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/jquery.js" defer></script>
+</body>
+</html>
